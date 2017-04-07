@@ -2,6 +2,7 @@ schema.org resources:
 
 * [schema.org](http://schema.org)
 * [schema.org Extensions](http://0.3-2b.schemaorgae.appspot.com/docs/extension.html)
+* [schema.org mailing list archives](https://lists.w3.org/Archives/Public/public-schemaorg/)
 
 RDF and JSON-LD resources:
 
