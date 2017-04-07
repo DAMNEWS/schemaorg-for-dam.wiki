@@ -5,6 +5,7 @@ schema.org resources:
 
 RDF and JSON-LD resources:
 
+* [OpenLink Structured Data Sniffer](http://osds.openlinksw.com/) browser extension for Chrome, Firefox
 * [EasyRDF Converter](http://www.easyrdf.org/converter)
 * [JSON-LD Playground](http://json-ld.org/playground/)
 
