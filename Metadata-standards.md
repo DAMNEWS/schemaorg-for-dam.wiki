@@ -5,7 +5,7 @@ Standards listed in the table below:
 * [schema.org](http://schema.org)
 * Dublin Core [DCMI Metadata Terms](http://dublincore.org/documents/dcmi-terms/) / [PDF](http://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata)
 * [IPTC Photo Metadata](https://iptc.org/standards/photo-metadata/iptc-standard/)
-* IPTC [Information Interchange Model IIM](https://iptc.org/standards/iim/) [PDF](http://www.iptc.org/std/IIM/4.1/specification/IPTC-IIM-Schema4XMP-1.0-spec_1.pdf)
+* IPTC [Information Interchange Model IIM](https://iptc.org/standards/iim/) / [PDF](http://www.iptc.org/std/IIM/4.1/specification/IPTC-IIM-Schema4XMP-1.0-spec_1.pdf)
 
 Namespace prefixes used in the table below:
 
